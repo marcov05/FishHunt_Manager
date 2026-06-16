@@ -1,6 +1,3 @@
-DROP DATABASE IF EXISTS fishhunt_manager;
-CREATE DATABASE fishhunt_manager CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE fishhunt_manager;
 
 CREATE TABLE categoria (
     id_categoria INT AUTO_INCREMENT PRIMARY KEY,

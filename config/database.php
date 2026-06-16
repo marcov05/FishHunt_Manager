@@ -1,11 +1,11 @@
 <?php
 
 const DB_CONFIG = [
-    'host' => '127.0.0.1',
+    'host' => 'sql107.infinityfree.com',
     'port' => '3306',
-    'dbname' => 'fishhunt_manager',
-    'user' => 'root',
-    'password' => '',
+    'dbname' => 'if0_42200174_fishhunt_manager',
+    'user' => 'if0_42200174',
+    'password' => 'DeluxM800',
     'charset' => 'utf8mb4',
 ];
 
